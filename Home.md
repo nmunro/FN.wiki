@@ -1,1 +1,3 @@
 Welcome to the FN wiki!
+
+FN is an library for me to experiment with functional programming concepts. I shall attempt to keep it fairly stable, however there's a lot to learn...
